@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+/* ── Brand theme tokens (Camelback Hardscapes — premium blue) ──
+   Token NAMES kept identical so all component classes work unchanged.
+   sand = light cool section bg   clay = brand blue accent   dusk = deep navy (dark sections)
+   stone = slate text             white = near-white         mid = borders */
+@theme {
+  --color-sand: #EEF3F9;
+  --color-clay: #2B5FB0;
+  --color-clay-dark: #1E4584;
+  --color-dusk: #0E1E38;
+  --color-stone: #56627A;
+  --color-white: #FBFCFE;
+  --color-mid: #D8E1ED;
+
+  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-body: var(--font-jost), system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-white);
+  color: var(--color-dusk);
+  font-family: var(--font-body);
+  font-weight: 300;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Utility: letter-spaced eyebrow text */
+.eyebrow {
+  font-size: 0.68rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Hide scrollbar (for service tab strip) */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+/* Subtle pulse for chat launcher */
+@keyframes soft-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(181, 133, 90, 0.45); }
+  50% { box-shadow: 0 0 0 12px rgba(181, 133, 90, 0); }
+}
+.animate-soft-pulse {
+  animation: soft-pulse 2.6s ease-in-out infinite;
+}
+
+/* Typing dots */
+@keyframes typing-bounce {
+  0%, 80%, 100% { transform: translateY(0); opacity: 0.4; }
+  40% { transform: translateY(-4px); opacity: 1; }
+}
+.typing-dot {
+  animation: typing-bounce 1.2s infinite ease-in-out;
+}
