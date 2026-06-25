@@ -48,7 +48,7 @@ export default function Sidebar({ email }: { email: string }) {
         <div className="flex items-center justify-between px-6 py-6">
           <Link href="/admin" className="flex items-center gap-2" onClick={() => setOpen(false)}>
             <Leaf size={20} className="text-clay" />
-            <span className="font-display text-lg font-bold tracking-tight">J&amp;M Landscape</span>
+            <span className="font-display text-lg font-bold tracking-tight">Camelback</span>
           </Link>
           <div className="hidden md:block">
             <NotificationBell align="left" />

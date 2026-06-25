@@ -14,7 +14,7 @@ export default async function KnowledgePage() {
     <div className="px-5 py-20 md:px-10 md:py-10">
       <h1 className="font-display text-3xl text-dusk">Knowledge Base</h1>
       <p className="mt-1 text-sm text-stone">
-        Add business information — services, pricing, FAQs, policies — so Jay can answer visitors accurately.
+        Add business information — services, pricing, FAQs, policies — so Cam can answer visitors accurately.
       </p>
       <KnowledgeClient initialDocs={(data as Doc[]) ?? []} />
     </div>

@@ -35,7 +35,7 @@ export default function LoginPage() {
             <Leaf size={26} />
           </span>
           <h1 className="font-display text-2xl text-dusk">Admin Dashboard</h1>
-          <p className="mt-1 text-[0.7rem] uppercase tracking-[0.2em] text-stone">J&M Landscape Design</p>
+          <p className="mt-1 text-[0.7rem] uppercase tracking-[0.2em] text-stone">Camelback Hardscapes</p>
         </div>
         <form onSubmit={onSubmit} className="space-y-5 rounded-lg border border-mid bg-white p-8 shadow-sm">
           <div>

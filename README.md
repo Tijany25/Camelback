@@ -1,9 +1,9 @@
-# J&M Landscape Design — Website + AI Lead-Capture Chatbot + Admin Dashboard
+# Camelback Hardscapes — Website + AI Lead-Capture Chatbot + Admin Dashboard
 
 A luxury landscape-design marketing site (Next.js 15, App Router) with:
 
 - 🎨 **Animated, responsive marketing site** — Framer Motion scroll reveals, parallax hero, Tailwind v4, lucide icons.
-- 💬 **AI chatbot ("Jay")** — answers from your business knowledge base, captures leads conversationally (name → phone → optional email), and escalates to a human when stuck.
+- 💬 **AI chatbot ("Cam")** — answers from your business knowledge base, captures leads conversationally (name → phone → optional email), and escalates to a human when stuck.
 - 🛠 **Admin dashboard** — upload business info for the AI, view & manage leads, read chat transcripts, and get realtime notifications.
 - 🆓 **100% free stack** — Supabase (DB + auth), Groq + Gemini (AI), Resend (email).
 
@@ -54,16 +54,16 @@ npm run dev
 
 ## 6. Feed the AI
 
-Log into `/admin → Knowledge Base` and paste in your business info — services, pricing, service areas, FAQs, policies, hours. Each document is auto-split into searchable chunks. The more you add, the smarter Jay gets. A starter document is in [`seed-knowledge.md`](./seed-knowledge.md) — copy/paste it to get going.
+Log into `/admin → Knowledge Base` and paste in your business info — services, pricing, service areas, FAQs, policies, hours. Each document is auto-split into searchable chunks. The more you add, the smarter Cam gets. A starter document is in [`seed-knowledge.md`](./seed-knowledge.md) — copy/paste it to get going.
 
 ---
 
 ## How the lead capture & escalation works
 
-1. A visitor opens the chat bubble and talks to **Jay**.
-2. Jay answers using your Knowledge Base, and naturally asks for their **name**, then **phone**, then **optionally email** — one at a time, never like a form.
+1. A visitor opens the chat bubble and talks to **Cam**.
+2. Cam answers using your Knowledge Base, and naturally asks for their **name**, then **phone**, then **optionally email** — one at a time, never like a form.
 3. Captured details appear under **Admin → Leads** automatically (also parsed from the contact form).
-4. If Jay can't answer something (no info, needs a quote, frustrated visitor), it reassures the visitor, makes sure it has their contact info, and **escalates**:
+4. If Cam can't answer something (no info, needs a quote, frustrated visitor), it reassures the visitor, makes sure it has their contact info, and **escalates**:
    - the conversation is flagged **Needs Attention**,
    - a **dashboard notification** fires (the bell, realtime),
    - an **email** is sent to `ADMIN_NOTIFY_EMAIL` (if Resend is configured).

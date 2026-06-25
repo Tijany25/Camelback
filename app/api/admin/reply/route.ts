@@ -6,7 +6,7 @@ export const runtime = 'nodejs'
 /**
  * Admin "human takeover" — lets a logged-in admin reply inside a conversation.
  * The reply is stored as an assistant message so it (a) renders to the visitor
- * exactly like Jay and (b) becomes part of the context if the AI continues.
+ * exactly like Cam and (b) becomes part of the context if the AI continues.
  */
 export async function POST(request: NextRequest) {
   const supabase = await createServerSupabase()

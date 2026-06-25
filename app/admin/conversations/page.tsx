@@ -15,7 +15,7 @@ export default async function ConversationsPage() {
   return (
     <div className="px-5 py-20 md:px-10 md:py-10">
       <h1 className="font-display text-3xl text-dusk">Conversations</h1>
-      <p className="mt-1 text-sm text-stone">Full chat transcripts between visitors and Jay.</p>
+      <p className="mt-1 text-sm text-stone">Full chat transcripts between visitors and Cam.</p>
       <Suspense fallback={<p className="mt-6 text-sm text-stone">Loading…</p>}>
         <ConversationsClient initial={(data as unknown as Conversation[]) ?? []} />
       </Suspense>

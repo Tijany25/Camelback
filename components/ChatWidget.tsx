@@ -302,7 +302,7 @@ function RegistrationForm({ onSubmit }: { onSubmit: (e: FormEvent<HTMLFormElemen
         <RegField name="name" label="Your name" placeholder="James Anderson" required />
         <RegField name="phone" label="Phone number" type="tel" placeholder="(480) 000-0000" required />
         <RegField name="email" label="Email (optional)" type="email" placeholder="james@example.com" />
-        <RegField name="address" label="Property address / area (optional)" placeholder="Mesa, AZ 85201" />
+        <RegField name="address" label="Property address / area (optional)" placeholder="Scottsdale, AZ 85251" />
         <button
           type="submit"
           className="w-full rounded-xl bg-clay py-3 text-[0.72rem] uppercase tracking-[0.2em] text-white transition-colors hover:bg-clay-dark"

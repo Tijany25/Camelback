@@ -155,7 +155,7 @@ export default function ConversationsClient({ initial }: { initial: Conversation
                 </button>
               </div>
               <p className="mt-1.5 px-1 text-[0.62rem] text-stone/60">
-                Your reply appears in the visitor&apos;s chat as a message from J&M Landscape Design.
+                Your reply appears in the visitor&apos;s chat as a message from Camelback Hardscapes.
               </p>
             </div>
           </>

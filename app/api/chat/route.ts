@@ -178,7 +178,7 @@ async function persistAndEscalate(supabase: SB, conversationId: string, full: st
   createNotification(
     'escalation',
     'A visitor needs human help',
-    `${conv?.visitor_name ?? 'A visitor'} asked something Jay couldn't answer.`
+    `${conv?.visitor_name ?? 'A visitor'} asked something Cam couldn't answer.`
   ).catch(() => {})
 
   emailAdminEscalation({

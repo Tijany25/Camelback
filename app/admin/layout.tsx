@@ -1,7 +1,7 @@
 import { createServerSupabase } from '@/lib/supabase/server'
 import Sidebar from '@/components/admin/Sidebar'
 
-export const metadata = { title: 'Admin · J&M Landscape Design' }
+export const metadata = { title: 'Admin · Camelback Hardscapes' }
 
 export default async function AdminLayout({ children }: { children: React.ReactNode }) {
   const supabase = await createServerSupabase()

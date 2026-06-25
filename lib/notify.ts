@@ -35,7 +35,7 @@ export async function emailAdminEscalation(data: EscalationEmailData): Promise<v
   const html = `
     <div style="font-family:system-ui,sans-serif;max-width:520px;margin:0 auto;color:#2C2418">
       <h2 style="font-weight:500;color:#B5855A">A visitor needs your attention</h2>
-      <p>Jay (the website assistant) couldn't fully help a visitor and has flagged this conversation for follow-up.</p>
+      <p>Cam (the website assistant) couldn't fully help a visitor and has flagged this conversation for follow-up.</p>
       <table style="width:100%;border-collapse:collapse;margin:16px 0">
         <tr><td style="padding:6px 0;color:#7A6E62">Name</td><td style="padding:6px 0;font-weight:500">${esc(data.visitorName) || '—'}</td></tr>
         <tr><td style="padding:6px 0;color:#7A6E62">Phone</td><td style="padding:6px 0;font-weight:500">${esc(data.visitorPhone) || '—'}</td></tr>
@@ -51,9 +51,9 @@ export async function emailAdminEscalation(data: EscalationEmailData): Promise<v
       method: 'POST',
       headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        from: `J&M Landscape Design <${from}>`,
+        from: `Camelback Hardscapes <${from}>`,
         to: [to],
-        subject: '🌵 New lead needs follow-up — J&M Landscape Design',
+        subject: '🏡 New lead needs follow-up — Camelback Hardscapes',
         html,
       }),
     })

@@ -91,7 +91,7 @@ export default function KnowledgeClient({ initialDocs }: { initialDocs: Doc[] })
           value={content}
           onChange={(e) => setContent(e.target.value)}
           rows={10}
-          placeholder="Paste anything Jay should know — service descriptions, pricing, hours, FAQs, policies, common questions and answers…"
+          placeholder="Paste anything Cam should know — service descriptions, pricing, hours, FAQs, policies, common questions and answers…"
           className="mt-2 w-full resize-y rounded-md border border-mid bg-sand/30 px-3 py-2.5 text-sm outline-none focus:border-clay"
         />
 
@@ -126,7 +126,7 @@ export default function KnowledgeClient({ initialDocs }: { initialDocs: Doc[] })
         <div className="space-y-3">
           {docs.length === 0 && (
             <p className="rounded-xl border border-mid bg-white px-4 py-10 text-center text-sm text-stone">
-              Nothing yet. Add your first document so Jay can start answering.
+              Nothing yet. Add your first document so Cam can start answering.
             </p>
           )}
           {docs.map((d) => (
